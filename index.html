@@ -288,26 +288,26 @@
 
     <!-- 1. EXECUTIVE HEADER NAVBAR -->
     <header class="sticky top-0 z-50 bg-[#0A0D1A]/90 backdrop-blur-md border-b border-gold-400/20">
-        <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 h-18 sm:h-22 py-3 flex items-center justify-between gap-3">
+        <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 h-18 sm:h-22 py-3 grid grid-cols-[1fr_auto_1fr] items-center gap-1 sm:gap-3">
             <!-- Left: FWA Dove Logo as Interactive Sidebar Menu Trigger -->
-            <div class="flex items-center shrink-0">
+            <div class="flex items-center justify-start min-w-0">
                 <button type="button"
                         id="navbarDoveAnchor"
                         onclick="toggleNavSidebar(true)"
                         title="Open Menu"
                         aria-label="Open Navigation Menu"
-                        class="group relative inline-flex items-center gap-2 p-1.5 rounded-2xl border border-transparent hover:border-gold-400/40 hover:bg-gold-400/10 cursor-pointer transition-all duration-200 focus:outline-none">
+                        class="group relative inline-flex items-center gap-2 p-1 sm:p-1.5 -ml-1 sm:ml-0 rounded-2xl border border-transparent hover:border-gold-400/40 hover:bg-gold-400/10 cursor-pointer transition-all duration-200 focus:outline-none">
                     <img src="https://i.ibb.co/BbWyVWy/FAITH-WORKS-AGENCY-LOGO.png" 
                          alt="Faith Works Agency Menu" 
-                         class="h-11 sm:h-13 w-auto object-contain drop-shadow-[0_0_14px_rgba(212,175,55,0.5)] group-hover:scale-105 transition-transform" />
+                         class="h-10 sm:h-13 w-auto object-contain drop-shadow-[0_0_14px_rgba(212,175,55,0.5)] group-hover:scale-105 transition-transform" />
                     <span class="hidden md:inline text-[10px] font-extrabold uppercase tracking-widest text-gold-300/90 group-hover:text-gold-200 pr-1">Menu</span>
                 </button>
             </div>
 
             <!-- Center: Luxury Gold Olive Tree Emblem & Faith Works Agency Crest -->
-            <a href="#" class="group relative flex items-center gap-3 sm:gap-4 px-2 sm:px-4 py-1.5 transition-all duration-300">
+            <a href="#" class="group relative flex items-center justify-center gap-1.5 sm:gap-4 px-1 sm:px-4 py-1.5 transition-all duration-300">
                 <!-- Left Luxury Gold Olive Branch SVG -->
-                <svg class="w-7 h-9 sm:w-9 sm:h-11 shrink-0 drop-shadow-[0_0_10px_rgba(212,175,55,0.55)] group-hover:-rotate-6 transition-transform duration-300" viewBox="0 0 48 64" fill="none">
+                <svg class="w-5 h-7 sm:w-9 sm:h-11 shrink-0 drop-shadow-[0_0_10px_rgba(212,175,55,0.55)] group-hover:-rotate-6 transition-transform duration-300" viewBox="0 0 48 64" fill="none">
                     <defs>
                         <linearGradient id="oliveGoldLeft" x1="0" y1="0" x2="48" y2="64" gradientUnits="userSpaceOnUse">
                             <stop offset="0%" stop-color="#FFF2C2"/>
@@ -333,20 +333,20 @@
 
                 <!-- Brand Typography & Gold Olive Tree Centerpiece -->
                 <div class="flex flex-col items-center text-center">
-                    <span class="font-serif font-black text-base sm:text-2xl tracking-[0.18em] leading-none whitespace-nowrap metallic-gold-shine">
+                    <span class="font-serif font-black text-sm sm:text-2xl tracking-[0.14em] sm:tracking-[0.18em] leading-none whitespace-nowrap metallic-gold-shine">
                         FAITH WORKS
                     </span>
-                    <div class="flex items-center gap-2 mt-1.5">
-                        <span class="h-[1px] w-5 sm:w-9 bg-gradient-to-r from-transparent via-gold-400 to-white"></span>
-                        <span class="font-serif font-extrabold text-[9.5px] sm:text-[11px] tracking-[0.36em] uppercase leading-none glowing-white-agency">
+                    <div class="flex items-center gap-1.5 sm:gap-2 mt-1.5">
+                        <span class="h-[1px] w-4 sm:w-9 bg-gradient-to-r from-transparent via-gold-400 to-white"></span>
+                        <span class="font-serif font-extrabold text-[8.5px] sm:text-[11px] tracking-[0.32em] sm:tracking-[0.36em] uppercase leading-none glowing-white-agency">
                             AGENCY
                         </span>
-                        <span class="h-[1px] w-5 sm:w-9 bg-gradient-to-l from-transparent via-gold-400 to-white"></span>
+                        <span class="h-[1px] w-4 sm:w-9 bg-gradient-to-l from-transparent via-gold-400 to-white"></span>
                     </div>
                 </div>
 
                 <!-- Right Mirrored Luxury Gold Olive Branch SVG -->
-                <svg class="w-7 h-9 sm:w-9 sm:h-11 shrink-0 drop-shadow-[0_0_10px_rgba(212,175,55,0.55)] group-hover:rotate-6 transition-transform duration-300 scale-x-[-1]" viewBox="0 0 48 64" fill="none">
+                <svg class="w-5 h-7 sm:w-9 sm:h-11 shrink-0 drop-shadow-[0_0_10px_rgba(212,175,55,0.55)] group-hover:rotate-6 transition-transform duration-300 scale-x-[-1]" viewBox="0 0 48 64" fill="none">
                     <path d="M37 57C24 46 18 32 22 9" stroke="url(#oliveGoldLeft)" stroke-width="2.4" stroke-linecap="round"/>
                     <path d="M22 11C15 10 11 5 14 1C19 2 22 6 22 11Z" fill="url(#oliveGoldLeft)"/>
                     <path d="M21 21C12 20 7 14 11 9C17 10 21 15 21 21Z" fill="url(#oliveGoldLeft)"/>
@@ -361,14 +361,15 @@
                 </svg>
             </a>
 
-            <!-- Right: Direct Contact CTA -->
-            <div class="flex items-center gap-2 shrink-0">
+            <!-- Right: Direct WhatsApp Icon CTA -->
+            <div class="flex items-center justify-end min-w-0">
                 <a href="https://api.whatsapp.com/send?phone=27693930630&text=Hi%20Faith%20Works%20Agency!%20%F0%9F%91%8B%20I'd%20like%20to%20inquire%20about%20your%20services." 
                    target="_blank" 
                    rel="noopener noreferrer"
-                   class="gold-button px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-full text-[11px] sm:text-xs uppercase tracking-wider flex items-center gap-1.5 sm:gap-2 shadow-lg hover:scale-105 transition-all whitespace-nowrap">
-                    <span>Contact<span class="hidden sm:inline"> Agency</span></span>
-                    <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                   aria-label="Chat with Faith Works Agency on WhatsApp"
+                   title="Chat on WhatsApp"
+                   class="gold-button w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-all shrink-0">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.025-1.055z"/>
                     </svg>
                 </a>
@@ -1650,6 +1651,13 @@
                     <span>•</span>
                     <button type="button" onclick="openLegalModal('google')" class="hover:text-gold-300">Google Disclaimer</button>
                 </div>
+            </div>
+
+            <!-- Closing Blessing Banner -->
+            <div class="pt-2 text-center">
+                <p class="font-serif font-black text-lg sm:text-2xl tracking-[0.28em] uppercase metallic-gold-shine">
+                    GOD BLESS YOU
+                </p>
             </div>
         </div>
     </footer>
